@@ -98,3 +98,12 @@ This repository includes [`vercel.json`](./vercel.json) pre-configured for Vite.
    - **Build Command**: `npm run build`
    - **Output Directory**: `dist`
 4. Click **Deploy**.
+5. ## 🌐 Live Demo
+
+🚀 **Try Tiply Live:**
+https://tiply-eight.vercel.app
+
+## 🔗 Project Links
+
+- Live Website: https://tiply-eight.vercel.app
+- GitHub Repository: https://github.com/tharanip905-sketch/TIP-CALCULATOR
